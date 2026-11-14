@@ -1,0 +1,17 @@
+{
+  "name": "Cartão Fidelidade",
+  "short_name": "Fidelidade",
+  "description": "Cartão fidelidade digital: carimbe, acompanhe clientes e entregue o brinde.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8F4FC",
+  "theme_color": "#7E22CE",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
